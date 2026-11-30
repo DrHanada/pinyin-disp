@@ -27,7 +27,7 @@ jobs:
       - name: Upload XPI and lockfile
         uses: actions/upload-artifact@v5
         with:
-          name: thunderbird-pinyin-display-0.1.1-submission
+          name: thunderbird-pinyin-display-1.0.0-submission
           path: |
             dist/*.xpi
             package-lock.json
