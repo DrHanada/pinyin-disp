@@ -9,7 +9,7 @@
     "64": "icons/icon-64.png",
     "128": "icons/icon-128.png"
   },
-  "permissions": ["messagesModify"],
+  "permissions": ["messagesRead"],
   "background": {
     "scripts": ["background.js"]
   },
