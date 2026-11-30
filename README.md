@@ -1,4 +1,4 @@
-# Thunderbird Pinyin Display
+# Pinyin Display
 
 Thunderbird add-on that displays pinyin for selected Simplified Chinese text in an email message.
 
