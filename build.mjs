@@ -60,7 +60,7 @@ async function addFiles(directory, relativeDirectory = "") {
 
 await addFiles(dist);
 const xpi = zipSync(files, { level: 9 });
-const xpiPath = path.join(dist, `thunderbird-pinyin-display-${manifest.version}.xpi`);
+const xpiPath = path.join(dist, `pinyin-display-${manifest.version}.xpi`);
 await (await import("node:fs/promises")).writeFile(xpiPath, xpi);
 
 console.log(`Built ${xpiPath}`);
